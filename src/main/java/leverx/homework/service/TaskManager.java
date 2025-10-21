@@ -6,6 +6,7 @@ import lombok.Getter;
 
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Optional;
 
 public class TaskManager {
     private final List<Task> tasks;
@@ -21,6 +22,7 @@ public class TaskManager {
     private TaskManager() {
         tasks = new ArrayList<>();
     }
+
     public void addTask(Task task) {
         task.setId(tasks.size()); // автоназначение ID
         tasks.add(task);
@@ -38,6 +40,22 @@ public class TaskManager {
             tasks.get(id).setProgress(TaskEnums.Progress.DONE);
         } else {
             System.out.println("Invalid task id!");
+        }
+    }
+
+    public void markInProgress(int id) {
+        if (id >= 0 && id < tasks.size()) {
+            tasks.get(id).setProgress(TaskEnums.Progress.IN_PROGRESS);
+        } else {
+            System.out.println("Invalid task id!");
+        }
+    }
+
+    public Optional<TaskEnums.Progress> getTaskStatus(int id) {
+        if (id >= 0 && id < tasks.size()) {
+            return Optional.of(tasks.get(id).getProgress());
+        } else {
+            return Optional.empty();
         }
     }
 
