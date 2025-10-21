@@ -4,12 +4,12 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="f372a7b9-19bd-4748-b280-e919c4bbe354" name="Changes" comment="menu done">
+    <list default="true" id="f372a7b9-19bd-4748-b280-e919c4bbe354" name="Changes" comment="base version is complete">
+      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/leverx/homework/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/leverx/homework/Main.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/leverx/homework/data/TaskInitializer.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/leverx/homework/data/TaskInitializer.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/leverx/homework/model/Task.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/leverx/homework/model/Task.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/leverx/homework/service/TaskManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/leverx/homework/service/TaskManager.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/leverx/homework/ui/TaskMenu.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/leverx/homework/ui/TaskMenu.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -24,6 +24,11 @@
     </option>
   </component>
   <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="master" />
+      </map>
+    </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="ProjectColorInfo"><![CDATA[{
@@ -42,14 +47,16 @@
     "Application.Main.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "git-widget-placeholder": "master",
+    "git-widget-placeholder": "main-task",
     "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "D:/LeverX/TaskManager/src/main/java/out",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
     "settings.editor.selected.configurable": "preferences.lookFeel",
+    "two.files.diff.last.used.folder": "D:/LeverX/TaskManager/src/main/java/out",
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
@@ -69,7 +76,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1761068039113</updated>
-      <workItem from="1761068040205" duration="6177000" />
+      <workItem from="1761068040205" duration="10396000" />
     </task>
     <task id="LOCAL-00001" summary="packages done + model realised">
       <option name="closed" value="true" />
@@ -95,7 +102,15 @@
       <option name="project" value="LOCAL" />
       <updated>1761071635187</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="base version is complete">
+      <option name="closed" value="true" />
+      <created>1761075647830</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1761075647830</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -106,7 +121,19 @@
       <map>
         <entry key="MAIN">
           <value>
-            <State />
+            <State>
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="main-task" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+            </State>
           </value>
         </entry>
       </map>
@@ -116,6 +143,7 @@
     <MESSAGE value="packages done + model realised" />
     <MESSAGE value="task manager and task init done" />
     <MESSAGE value="menu done" />
-    <option name="LAST_COMMIT_MESSAGE" value="menu done" />
+    <MESSAGE value="base version is complete" />
+    <option name="LAST_COMMIT_MESSAGE" value="base version is complete" />
   </component>
 </project>

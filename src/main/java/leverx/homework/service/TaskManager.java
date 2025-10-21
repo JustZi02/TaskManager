@@ -2,7 +2,6 @@ package leverx.homework.service;
 
 import leverx.homework.model.Task;
 import leverx.homework.utility.TaskEnums;
-import lombok.Getter;
 
 import java.util.ArrayList;
 import java.util.List;
