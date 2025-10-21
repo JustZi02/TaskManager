@@ -4,12 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="f372a7b9-19bd-4748-b280-e919c4bbe354" name="Changes" comment="packages done + model realised">
-      <change afterPath="$PROJECT_DIR$/src/main/java/leverx/homework/data/TaskInitializer.java" afterDir="false" />
+    <list default="true" id="f372a7b9-19bd-4748-b280-e919c4bbe354" name="Changes" comment="task manager and task init done">
+      <change afterPath="$PROJECT_DIR$/src/main/java/leverx/homework/ui/TaskMenu.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/leverx/homework/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/leverx/homework/Main.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/leverx/homework/model/Task.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/leverx/homework/model/Task.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/leverx/homework/service/TaskManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/leverx/homework/service/TaskManager.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/leverx/homework/data/TaskInitializer.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/leverx/homework/data/TaskInitializer.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/leverx/homework/utility/TaskEnums.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/leverx/homework/utility/TaskEnums.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -40,6 +39,7 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "Application.Main.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "git-widget-placeholder": "master",
@@ -68,7 +68,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1761068039113</updated>
-      <workItem from="1761068040205" duration="2583000" />
+      <workItem from="1761068040205" duration="3395000" />
     </task>
     <task id="LOCAL-00001" summary="packages done + model realised">
       <option name="closed" value="true" />
@@ -78,7 +78,15 @@
       <option name="project" value="LOCAL" />
       <updated>1761069219023</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="task manager and task init done">
+      <option name="closed" value="true" />
+      <created>1761070649996</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1761070649996</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -97,6 +105,7 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="packages done + model realised" />
-    <option name="LAST_COMMIT_MESSAGE" value="packages done + model realised" />
+    <MESSAGE value="task manager and task init done" />
+    <option name="LAST_COMMIT_MESSAGE" value="task manager and task init done" />
   </component>
 </project>
