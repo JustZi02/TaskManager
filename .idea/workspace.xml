@@ -4,7 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="f372a7b9-19bd-4748-b280-e919c4bbe354" name="Changes" comment="README file created" />
+    <list default="true" id="f372a7b9-19bd-4748-b280-e919c4bbe354" name="Changes" comment="external lib lombok added">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -20,26 +24,26 @@
   <component name="Git.Settings">
     <option name="RECENT_BRANCH_BY_REPOSITORY">
       <map>
-        <entry key="$PROJECT_DIR$" value="master" />
+        <entry key="$PROJECT_DIR$" value="main-task" />
       </map>
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "JustZi02"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;JustZi02&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/JustZi02/TaskManager.git",
-    "accountId": "3ee59185-0679-46c8-bcb7-10b60d6b579c"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/JustZi02/TaskManager.git&quot;,
+    &quot;accountId&quot;: &quot;3ee59185-0679-46c8-bcb7-10b60d6b579c&quot;
   }
-}]]></component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 1
-}]]></component>
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1
+}</component>
   <component name="ProjectId" id="34NxsE0MRtMvrUAgOPk1lrPuX9s" />
   <component name="ProjectLevelVcsManager" settingsEditedManually="true">
     <ConfirmationsSetting value="2" id="Add" />
@@ -50,10 +54,12 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "ASKED_ADD_EXTERNAL_FILES": "true",
     "Application.Main.executor": "Run",
+    "Application.TaskManager.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "git-widget-placeholder": "main-task",
+    "git-widget-placeholder": "ext__library",
     "kotlin-language-version-configured": "true",
     "last_opened_file_path": "D:/LeverX/TaskManager/src/main/java/out",
     "node.js.detected.package.eslint": "true",
@@ -66,6 +72,15 @@
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
+  <component name="RunManager">
+    <configuration name="TaskManager" type="Application" factoryName="Application">
+      <option name="MAIN_CLASS_NAME" value="leverx.homework.Main" />
+      <module name="TaskManager" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -83,6 +98,7 @@
       <option name="presentableId" value="Default" />
       <updated>1761068039113</updated>
       <workItem from="1761068040205" duration="10656000" />
+      <workItem from="1761141402516" duration="2445000" />
     </task>
     <task id="LOCAL-00001" summary="packages done + model realised">
       <option name="closed" value="true" />
@@ -124,7 +140,15 @@
       <option name="project" value="LOCAL" />
       <updated>1761079921121</updated>
     </task>
-    <option name="localTasksCounter" value="6" />
+    <task id="LOCAL-00006" summary="external lib lombok added">
+      <option name="closed" value="true" />
+      <created>1761141610845</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1761141610846</updated>
+    </task>
+    <option name="localTasksCounter" value="7" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -141,7 +165,7 @@
                   <entry key="branch">
                     <value>
                       <list>
-                        <option value="main-task" />
+                        <option value="ext_library" />
                       </list>
                     </value>
                   </entry>
@@ -154,11 +178,13 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
+    <option name="ADD_EXTERNAL_FILES_SILENTLY" value="true" />
     <MESSAGE value="packages done + model realised" />
     <MESSAGE value="task manager and task init done" />
     <MESSAGE value="menu done" />
     <MESSAGE value="base version is complete" />
     <MESSAGE value="README file created" />
-    <option name="LAST_COMMIT_MESSAGE" value="README file created" />
+    <MESSAGE value="external lib lombok added" />
+    <option name="LAST_COMMIT_MESSAGE" value="external lib lombok added" />
   </component>
 </project>
