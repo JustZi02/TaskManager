@@ -28,9 +28,20 @@ public class TaskManager {
     }
 
     public void showAllTasks() {
+
+        //Local class
+        class TaskOutput
+        {
+            public String display(Task display_task)
+            {
+               return (display_task.getId()
+                        + ". [" + display_task.getProgress() + "] "
+                        + display_task.getTaskName()
+                        + " (" + display_task.getPriority() + ")");
+            }
+        }
         for (Task task : tasks) {
-            System.out.println(task.getId() + ". [" + task.getProgress() + "] " + task.getTaskName()
-                    + " (" + task.getPriority() + ")");
+            System.out.println(new TaskOutput().display(task));
         }
     }
 
@@ -51,11 +62,16 @@ public class TaskManager {
     }
 
     public Optional<TaskEnums.Progress> getTaskStatus(int id) {
-        if (id >= 0 && id < tasks.size()) {
-            return Optional.of(tasks.get(id).getProgress());
-        } else {
-            return Optional.empty();
-        }
+        //Anonymous class
+        return new java.util.function.Supplier<Optional<TaskEnums.Progress>>() {
+            @Override
+            public Optional<TaskEnums.Progress> get() {
+                if (id >= 0 && id < tasks.size()) {
+                    return Optional.of(tasks.get(id).getProgress());
+                }
+                return Optional.empty();
+            }
+        }.get();
     }
 
 }

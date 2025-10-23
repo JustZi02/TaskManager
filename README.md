@@ -3,23 +3,24 @@
 
 ### Description
 A simple Java project demonstrating the use of packages and organized class structure.
+Local and anonymous classes added according to the task.
+Nested, local and anonymous classes marked with comments.
 
 ### Compile instruction
-1. Go to the root directory where package 'src/main/java' is located.
-2. Fill your 'out' file and compile program
+1. Go to the 'TaskManager' project directory.
+2. Compile program.
    ```bash
-   javac -d out leverx\homework\utility\*.java leverx\homework\data\*.java leverx\homework\ui\*.java leverx\homework\service\*.java leverx\homework\model\*.java leverx\homework\Main.java
+   mvn compile
 3. Start program:
     ```bash
-   java -cp out leverx.homework.Main
+   mvn exec:java -Dexec.mainClass="leverx.homework.Main"
 
 ### Create executable JAR file
-1. Go to the 'src/main/java' folder
-2. Create JAR file:
+1. Go to the 'TaskManager' folder
+2. Create JAR file with the command below. It will be created in "TaskManager\target\TaskManager-1.0-SNAPSHOT.jar"
    ```bash
-   jar cfe Homework1.jar leverx.homework.Main -C out .
+   mvn clean package
 3. Run JAR file:
    ```bash
-   java -jar Homework1.jar
-   
+   mvn exec:java -Dexec.mainClass="leverx.homework.Main"
 
