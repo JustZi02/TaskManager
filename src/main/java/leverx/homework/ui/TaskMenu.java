@@ -6,9 +6,9 @@ import leverx.homework.utility.TaskEnums;
 
 import java.util.Optional;
 import java.util.Scanner;
+import java.util.function.Consumer;
 
 public class TaskMenu {
-
     private final TaskManager taskManager = TaskManager.getInstance();
     private final Scanner scanner = new Scanner(System.in);
 
@@ -21,21 +21,27 @@ public class TaskMenu {
             System.out.println("0. Exit");
             System.out.print("Choose: ");
 
-            int choice = scanner.nextInt();
-            scanner.nextLine(); // чистим буфер
+            try {
+                int choice = scanner.nextInt();
+                scanner.nextLine();
 
-            switch (choice) {
-                case 1 -> taskManager.showAllTasks();
-                case 2 -> addTask();
-                case 3 -> changeStatus();
-                case 0 -> {
-                    System.out.println("Bye!");
-                    return;
+                switch (choice) {
+                    case 1 -> taskManager.showAllTasks();
+                    case 2 -> addTask();
+                    case 3 -> changeStatus();
+                    case 0 -> {
+                        System.out.println("Bye!");
+                        return;
+                    }
+                    default -> System.out.println("Invalid option!");
                 }
-                default -> System.out.println("Invalid option!");
+            } catch (java.util.InputMismatchException e) {
+                System.out.println("Invalid input! Please enter a number.");
+                scanner.nextLine();
             }
         }
     }
+
 
     private void addTask() {
         System.out.print("Enter task name: ");
@@ -52,34 +58,34 @@ public class TaskMenu {
                 System.out.println("Invalid priority! Please enter one of: LOW, MEDIUM, HIGH.");
             }
         }
-        taskManager.addTask(new Task(0, name, TaskEnums.Progress.TODO, priority));
+
+        // Anonymous class Supplier
+        Task task = new Task(0, name, TaskEnums.Progress.TODO, priority);
+        taskManager.addTask(task);
         System.out.println("Task added!");
     }
-
 
     private void changeStatus() {
         System.out.print("Enter task id: ");
         int id = scanner.nextInt();
+
         Optional<TaskEnums.Progress> progressOptional = taskManager.getTaskStatus(id);
         if (progressOptional.isEmpty()) {
             System.out.println("Invalid task number!");
             return;
         }
+
         TaskEnums.Progress progress = progressOptional.get();
-        switch (progress) {
-            case TODO:
-                taskManager.markInProgress(id);
-                break;
-            case IN_PROGRESS:
-                taskManager.markDone(id);
-                break;
-            case DONE:
-                System.out.println("Task was already completed!");
-                break;
-            default:
-                System.out.println("Invalid task number!");
 
-        }
+        // Consumer lambda
+        Consumer<Integer> updateStatus = (taskId) -> {
+            switch (progress) {
+                case TODO -> taskManager.markInProgress(taskId);
+                case IN_PROGRESS -> taskManager.markDone(taskId);
+                case DONE -> System.out.println("Task was already completed!");
+            }
+        };
 
+        updateStatus.accept(id);
     }
 }

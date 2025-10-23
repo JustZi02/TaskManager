@@ -4,10 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="f372a7b9-19bd-4748-b280-e919c4bbe354" name="Changes" comment="external lib lombok added">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    <list default="true" id="f372a7b9-19bd-4748-b280-e919c4bbe354" name="Changes" comment="Anonymous classes and lambda + menu fixed">
       <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -24,7 +22,7 @@
   <component name="Git.Settings">
     <option name="RECENT_BRANCH_BY_REPOSITORY">
       <map>
-        <entry key="$PROJECT_DIR$" value="main-task" />
+        <entry key="$PROJECT_DIR$" value="ext_library" />
       </map>
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
@@ -37,7 +35,7 @@
 }</component>
   <component name="GithubPullRequestsUISettings">{
   &quot;selectedUrlAndAccountId&quot;: {
-    &quot;url&quot;: &quot;https://github.com/JustZi02/TaskManager.git&quot;,
+    &quot;url&quot;: &quot;https://github.com/JustZi02/TaskManager&quot;,
     &quot;accountId&quot;: &quot;3ee59185-0679-46c8-bcb7-10b60d6b579c&quot;
   }
 }</component>
@@ -59,7 +57,7 @@
     "Application.TaskManager.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "git-widget-placeholder": "ext__library",
+    "git-widget-placeholder": "replacing",
     "kotlin-language-version-configured": "true",
     "last_opened_file_path": "D:/LeverX/TaskManager/src/main/java/out",
     "node.js.detected.package.eslint": "true",
@@ -99,6 +97,8 @@
       <updated>1761068039113</updated>
       <workItem from="1761068040205" duration="10656000" />
       <workItem from="1761141402516" duration="2445000" />
+      <workItem from="1761216953468" duration="30000" />
+      <workItem from="1761217015178" duration="1518000" />
     </task>
     <task id="LOCAL-00001" summary="packages done + model realised">
       <option name="closed" value="true" />
@@ -148,7 +148,15 @@
       <option name="project" value="LOCAL" />
       <updated>1761141610846</updated>
     </task>
-    <option name="localTasksCounter" value="7" />
+    <task id="LOCAL-00007" summary="Anonymous classes and lambda + menu fixed">
+      <option name="closed" value="true" />
+      <created>1761218373304</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1761218373304</updated>
+    </task>
+    <option name="localTasksCounter" value="8" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -185,6 +193,7 @@
     <MESSAGE value="base version is complete" />
     <MESSAGE value="README file created" />
     <MESSAGE value="external lib lombok added" />
-    <option name="LAST_COMMIT_MESSAGE" value="external lib lombok added" />
+    <MESSAGE value="Anonymous classes and lambda + menu fixed" />
+    <option name="LAST_COMMIT_MESSAGE" value="Anonymous classes and lambda + menu fixed" />
   </component>
 </project>

@@ -3,6 +3,7 @@
 
 ### Description
 A simple Java project demonstrating the use of packages and organized class structure.
+Many anonymous classes and lambda expressions are using here.
 
 ### Compile instruction
 1. Go to the 'TaskManager' project directory.

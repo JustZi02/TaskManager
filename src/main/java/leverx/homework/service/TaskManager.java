@@ -6,6 +6,8 @@ import leverx.homework.utility.TaskEnums;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Optional;
+import java.util.function.Consumer;
+import java.util.function.Supplier;
 
 public class TaskManager {
     private final List<Task> tasks;
@@ -22,40 +24,59 @@ public class TaskManager {
         tasks = new ArrayList<>();
     }
 
+    //Anonymous class and lambda
     public void addTask(Task task) {
-        task.setId(tasks.size()); // автоназначение ID
-        tasks.add(task);
+        Consumer<Task> addTaskConsumer = t -> {
+            t.setId(tasks.size());
+            tasks.add(t);
+        };
+        addTaskConsumer.accept(task);
     }
 
+    // Lambda
     public void showAllTasks() {
-        for (Task task : tasks) {
-            System.out.println(task.getId() + ". [" + task.getProgress() + "] " + task.getTaskName()
-                    + " (" + task.getPriority() + ")");
-        }
+        tasks.forEach(task -> System.out.println(
+                task.getId() + ". [" + task.getProgress() + "] " + task.getTaskName()
+                        + " (" + task.getPriority() + ")"
+        ));
     }
 
+    //Lambda
     public void markDone(int id) {
-        if (id >= 0 && id < tasks.size()) {
-            tasks.get(id).setProgress(TaskEnums.Progress.DONE);
-        } else {
-            System.out.println("Invalid task id!");
-        }
+        Consumer<Integer> markDoneLambda = taskId -> {
+            if (taskId >= 0 && taskId < tasks.size()) {
+                tasks.get(taskId).setProgress(TaskEnums.Progress.DONE);
+            } else {
+                System.out.println("Invalid task id!");
+            }
+        };
+        markDoneLambda.accept(id);
     }
 
+    //LambdaL
     public void markInProgress(int id) {
-        if (id >= 0 && id < tasks.size()) {
-            tasks.get(id).setProgress(TaskEnums.Progress.IN_PROGRESS);
-        } else {
-            System.out.println("Invalid task id!");
-        }
+        Consumer<Integer> markInProgressLambda = taskId -> {
+            if (taskId >= 0 && taskId < tasks.size()) {
+                tasks.get(taskId).setProgress(TaskEnums.Progress.IN_PROGRESS);
+            } else {
+                System.out.println("Invalid task id!");
+            }
+        };
+        markInProgressLambda.accept(id);
     }
+
+
 
     public Optional<TaskEnums.Progress> getTaskStatus(int id) {
-        if (id >= 0 && id < tasks.size()) {
-            return Optional.of(tasks.get(id).getProgress());
-        } else {
-            return Optional.empty();
-        }
+        //Lambda expression
+        Supplier<Optional<TaskEnums.Progress>> supplier = () -> {
+            if (id >= 0 && id < tasks.size()) {
+                return Optional.of(tasks.get(id).getProgress());
+            } else {
+                return Optional.empty();
+            }
+        };
+        return supplier.get();
     }
 
 }
