@@ -4,10 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="f372a7b9-19bd-4748-b280-e919c4bbe354" name="Changes" comment="external lib lombok added">
+    <list default="true" id="f372a7b9-19bd-4748-b280-e919c4bbe354" name="Changes" comment="readme file updated (mvn is using now)">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/leverx/homework/service/TaskManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/leverx/homework/service/TaskManager.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/leverx/homework/utility/TaskEnums.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/leverx/homework/utility/TaskEnums.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -24,7 +25,7 @@
   <component name="Git.Settings">
     <option name="RECENT_BRANCH_BY_REPOSITORY">
       <map>
-        <entry key="$PROJECT_DIR$" value="main-task" />
+        <entry key="$PROJECT_DIR$" value="ext_library" />
       </map>
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
@@ -59,7 +60,7 @@
     "Application.TaskManager.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "git-widget-placeholder": "ext__library",
+    "git-widget-placeholder": "ext__classes",
     "kotlin-language-version-configured": "true",
     "last_opened_file_path": "D:/LeverX/TaskManager/src/main/java/out",
     "node.js.detected.package.eslint": "true",
@@ -98,7 +99,8 @@
       <option name="presentableId" value="Default" />
       <updated>1761068039113</updated>
       <workItem from="1761068040205" duration="10656000" />
-      <workItem from="1761141402516" duration="2445000" />
+      <workItem from="1761141402516" duration="2942000" />
+      <workItem from="1761214706365" duration="1977000" />
     </task>
     <task id="LOCAL-00001" summary="packages done + model realised">
       <option name="closed" value="true" />
@@ -148,7 +150,23 @@
       <option name="project" value="LOCAL" />
       <updated>1761141610846</updated>
     </task>
-    <option name="localTasksCounter" value="7" />
+    <task id="LOCAL-00007" summary="readme file updated (mvn is using now)">
+      <option name="closed" value="true" />
+      <created>1761143900439</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1761143900439</updated>
+    </task>
+    <task id="LOCAL-00008" summary="readme file updated (mvn is using now)">
+      <option name="closed" value="true" />
+      <created>1761143954426</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1761143954426</updated>
+    </task>
+    <option name="localTasksCounter" value="9" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -165,7 +183,7 @@
                   <entry key="branch">
                     <value>
                       <list>
-                        <option value="ext_library" />
+                        <option value="ext_classes" />
                       </list>
                     </value>
                   </entry>
@@ -185,6 +203,7 @@
     <MESSAGE value="base version is complete" />
     <MESSAGE value="README file created" />
     <MESSAGE value="external lib lombok added" />
-    <option name="LAST_COMMIT_MESSAGE" value="external lib lombok added" />
+    <MESSAGE value="readme file updated (mvn is using now)" />
+    <option name="LAST_COMMIT_MESSAGE" value="readme file updated (mvn is using now)" />
   </component>
 </project>
